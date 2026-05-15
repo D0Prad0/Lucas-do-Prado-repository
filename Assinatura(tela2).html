@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agenda Fácil - Minhas Assinaturas</title>
+  <link rel="stylesheet" href="css/Assinatura(tela2).css" />
+</head>
+<body>
+
+  <header>
+    <h1>Agenda Fácil</h1>
+    <p>Agende serviços de forma simples, rápida e organizada.</p>
+    <button class="btn-login">Login</button>
+  </header>
+
+  <main>
+    <section class="assinaturas-container">
+      <h2>Minhas Assinaturas</h2>
+      <p class="subtitulo">Gerencie seus planos ativos e histórico de pagamentos</p>
+
+      <!-- Plano Ativo -->
+      <div class="card-plano ativo">
+        <div class="plano-info">
+          <span class="badge ativo-badge">● Ativo</span>
+          <h3>Plano Intermediário</h3>
+          <p>Para serviços com maior duração.</p>
+        </div>
+        <div class="plano-valor">
+          <span class="valor">R$ 3.000,00</span>
+          <span class="periodo">/mês</span>
+          <p class="renovacao">Renova em 15/06/2025</p>
+          <button class="btn-cancelar">Cancelar Plano</button>
+        </div>
+      </div>
+
+      <!-- Histórico -->
+      <h3 class="secao-titulo">Histórico de Pagamentos</h3>
+
+      <div class="tabela-historico">
+        <div class="linha-tabela cabecalho">
+          <span>Data</span>
+          <span>Descrição</span>
+          <span>Valor</span>
+          <span>Status</span>
+        </div>
+        <div class="linha-tabela">
+          <span>15/04/2025</span>
+          <span>Plano Intermediário</span>
+          <span>R$ 3.000,00</span>
+          <span class="status pago">Pago</span>
+        </div>
+        <div class="linha-tabela">
+          <span>15/03/2025</span>
+          <span>Plano Intermediário</span>
+          <span>R$ 3.000,00</span>
+          <span class="status pago">Pago</span>
+        </div>
+        <div class="linha-tabela">
+          <span>15/02/2025</span>
+          <span>Plano Básico</span>
+          <span>R$ 1.500,00</span>
+          <span class="status pago">Pago</span>
+        </div>
+        <div class="linha-tabela">
+          <span>15/01/2025</span>
+          <span>Plano Básico</span>
+          <span>R$ 1.500,00</span>
+          <span class="status pendente">Pendente</span>
+        </div>
+      </div>
+
+      <!-- Outros planos disponíveis -->
+      <h3 class="secao-titulo">Mudar de Plano</h3>
+      <div class="planos-disponiveis">
+
+        <div class="card-opcao">
+          <h4>Básico</h4>
+          <p>Ideal para trabalhos simples.</p>
+          <span class="preco">R$ 1.500,00</span>
+          <button class="btn-mudar">Selecionar</button>
+        </div>
+
+        <div class="card-opcao destaque">
+          <h4>Intermediário</h4>
+          <p>Para serviços com maior duração.</p>
+          <span class="preco">R$ 3.000,00</span>
+          <button class="btn-mudar ativo-btn">Plano Atual</button>
+        </div>
+
+        <div class="card-opcao">
+          <h4>Avançado</h4>
+          <p>Pacote completo.</p>
+          <span class="preco">R$ 5.000,00</span>
+          <button class="btn-mudar">Selecionar</button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Agenda Fácil. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
