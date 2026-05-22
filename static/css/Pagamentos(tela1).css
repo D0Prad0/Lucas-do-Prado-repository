@@ -1,0 +1,217 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background-color: #f4f1ec;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background-color: #6b7c5c;
+  color: white;
+  text-align: center;
+  padding: 40px 20px 30px;
+  position: relative;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.btn-login {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  background: white;
+  color: #6b7c5c;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-login:hover {
+  background-color: #eee;
+}
+
+/* MAIN */
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.pagamento-container h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #4a5c3a;
+  margin-bottom: 6px;
+}
+
+.subtitulo {
+  text-align: center;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.form-pagamento {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* RESUMO */
+.resumo-plano {
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  flex: 1;
+  min-width: 250px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.resumo-plano h3 {
+  color: #6b7c5c;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  border-bottom: 2px solid #e0ddd8;
+  padding-bottom: 10px;
+}
+
+.linha-resumo {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0ede8;
+  font-size: 0.95rem;
+}
+
+.linha-resumo.total {
+  font-weight: bold;
+  font-size: 1.05rem;
+  color: #4a5c3a;
+  border-bottom: none;
+  margin-top: 8px;
+}
+
+.desconto {
+  color: #7aab5a;
+}
+
+/* DADOS PAGAMENTO */
+.dados-pagamento {
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  flex: 2;
+  min-width: 300px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.dados-pagamento h3 {
+  color: #6b7c5c;
+  margin-bottom: 14px;
+  margin-top: 20px;
+  font-size: 1.1rem;
+}
+
+.dados-pagamento h3:first-child {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  color: #555;
+  margin-bottom: 4px;
+  margin-top: 14px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background-color: #fafaf8;
+  transition: border 0.2s;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #6b7c5c;
+}
+
+.linha-campos {
+  display: flex;
+  gap: 16px;
+}
+
+.linha-campos div {
+  flex: 1;
+}
+
+/* OPÇÕES DE PAGAMENTO */
+.opcoes-pagamento {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.opcao {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background: #f4f1ec;
+  padding: 8px 14px;
+  border-radius: 8px;
+  margin-top: 0;
+}
+
+.opcao input {
+  accent-color: #6b7c5c;
+}
+
+/* BOTÃO PAGAR */
+.btn-pagar {
+  margin-top: 24px;
+  width: 100%;
+  padding: 14px;
+  background-color: #6b7c5c;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-pagar:hover {
+  background-color: #5a6a4c;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 24px;
+  color: #999;
+  font-size: 0.85rem;
+  margin-top: 40px;
+}

@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>{% block title %}Agenda Fácil{% endblock %}</title>
+  <link rel="stylesheet" href="{% block css %}{% endblock %}" />
+</head>
+<body>
+
+  <header>
+    <h1>Agenda Fácil</h1>
+    <p>Agende serviços de forma simples, rápida e organizada.</p>
+    <button class="btn-login">Login</button>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Agenda Fácil. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
