@@ -5,3 +5,6 @@ def pagamentos(request):
 
 def assinaturas(request):
     return render(request, 'assinaturas.html')
+
+def mapa(request):
+    return render(request, 'mapa.html')

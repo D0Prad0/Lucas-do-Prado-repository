@@ -1,0 +1,115 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Agenda Fácil - Mapa de Demandas{% endblock %}
+
+{% block css %}{% static 'css/mapa(tela3).css' %}{% endblock %}
+
+{% block content %}
+<section class="mapa-container">
+  <div class="mapa-header">
+    <h2>Mapa de Demandas</h2>
+    <p class="subtitulo">Encontre quem precisa de serviços na sua região</p>
+  </div>
+
+  <div class="mapa-wrapper">
+    <!-- Mapa ilustrativo de fundo -->
+    <div class="mapa-fundo">
+      <!-- Grid de ruas -->
+      <div class="rua rua-h" style="top: 20%"></div>
+      <div class="rua rua-h" style="top: 45%"></div>
+      <div class="rua rua-h" style="top: 70%"></div>
+      <div class="rua rua-v" style="left: 20%"></div>
+      <div class="rua rua-v" style="left: 50%"></div>
+      <div class="rua rua-v" style="left: 78%"></div>
+      <!-- Blocos de quarteirões -->
+      <div class="bloco" style="top: 25%; left: 22%; width: 26%; height: 18%;"></div>
+      <div class="bloco" style="top: 25%; left: 52%; width: 24%; height: 18%;"></div>
+      <div class="bloco" style="top: 50%; left: 22%; width: 26%; height: 18%;"></div>
+      <div class="bloco" style="top: 50%; left: 52%; width: 24%; height: 18%;"></div>
+      <div class="bloco" style="top: 3%; left: 22%; width: 14%; height: 14%;"></div>
+      <div class="bloco" style="top: 3%; left: 52%; width: 24%; height: 14%;"></div>
+      <div class="bloco" style="top: 75%; left: 22%; width: 26%; height: 20%;"></div>
+      <div class="bloco" style="top: 75%; left: 52%; width: 24%; height: 20%;"></div>
+      <!-- Área verde -->
+      <div class="area-verde" style="top: 3%; left: 38%; width: 12%; height: 14%;"></div>
+      <div class="area-verde" style="top: 50%; left: 3%; width: 15%; height: 18%;"></div>
+    </div>
+
+    <!-- Pins de demanda sobre o mapa -->
+    <div class="pin" style="top: 18%; left: 30%;">
+      <div class="pin-icone">🌿</div>
+      <div class="pin-card">
+        <span class="pin-tipo">Jardineiro</span>
+        <div class="pin-info">
+          <p class="pin-nome">Maria Souza</p>
+          <p class="pin-local">📍 Vila Madalena</p>
+          <p class="pin-contato">📞 (11) 99123-4567</p>
+          <p class="pin-preco">💰 R$ 150,00</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pin" style="top: 38%; left: 58%;">
+      <div class="pin-icone">🔧</div>
+      <div class="pin-card">
+        <span class="pin-tipo">Encanador</span>
+        <div class="pin-info">
+          <p class="pin-nome">João Ferreira</p>
+          <p class="pin-local">📍 Pinheiros</p>
+          <p class="pin-contato">📞 (11) 98765-4321</p>
+          <p class="pin-preco">💰 R$ 200,00</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pin" style="top: 55%; left: 25%;">
+      <div class="pin-icone">🎨</div>
+      <div class="pin-card">
+        <span class="pin-tipo">Pintor</span>
+        <div class="pin-info">
+          <p class="pin-nome">Carlos Lima</p>
+          <p class="pin-local">📍 Itaim Bibi</p>
+          <p class="pin-contato">📞 (11) 91234-5678</p>
+          <p class="pin-preco">💰 R$ 300,00</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pin" style="top: 25%; left: 70%;">
+      <div class="pin-icone">🧹</div>
+      <div class="pin-card">
+        <span class="pin-tipo">Faxineira</span>
+        <div class="pin-info">
+          <p class="pin-nome">Ana Paula</p>
+          <p class="pin-local">📍 Moema</p>
+          <p class="pin-contato">📞 (11) 97654-3210</p>
+          <p class="pin-preco">💰 R$ 180,00</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pin" style="top: 65%; left: 62%;">
+      <div class="pin-icone">⚡</div>
+      <div class="pin-card">
+        <span class="pin-tipo">Eletricista</span>
+        <div class="pin-info">
+          <p class="pin-nome">Roberto Silva</p>
+          <p class="pin-local">📍 Brooklin</p>
+          <p class="pin-contato">📞 (11) 96543-2109</p>
+          <p class="pin-preco">💰 R$ 250,00</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="legenda">
+    <span>🌿 Jardineiro</span>
+    <span>🔧 Encanador</span>
+    <span>🎨 Pintor</span>
+    <span>🧹 Limpeza</span>
+    <span>⚡ Eletricista</span>
+  </div>
+</section>
+{% endblock %}

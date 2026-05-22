@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background-color: #f4f1ec;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background-color: #6b7c5c;
+  color: white;
+  text-align: center;
+  padding: 40px 20px 30px;
+  position: relative;
+}
+header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+header p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+.btn-login {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  background: white;
+  color: #6b7c5c;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+.btn-login:hover {
+  background-color: #eee;
+}
+
+/* MAIN */
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.mapa-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+.mapa-header h2 {
+  font-size: 1.8rem;
+  color: #4a5c3a;
+  margin-bottom: 6px;
+}
+.subtitulo {
+  color: #777;
+}
+
+/* MAPA WRAPPER */
+.mapa-wrapper {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+
+/* MAPA FUNDO ILUSTRATIVO */
+.mapa-fundo {
+  position: absolute;
+  inset: 0;
+  background-color: #e8e0d0;
+}
+
+.rua {
+  position: absolute;
+  background-color: #f5f0e8;
+}
+.rua-h {
+  width: 100%;
+  height: 12px;
+}
+.rua-v {
+  height: 100%;
+  width: 12px;
+}
+
+.bloco {
+  position: absolute;
+  background-color: #d4ccc0;
+  border-radius: 4px;
+}
+
+.area-verde {
+  position: absolute;
+  background-color: #b8cfa8;
+  border-radius: 6px;
+}
+
+/* PINS */
+.pin {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.pin-icone {
+  width: 40px;
+  height: 40px;
+  background-color: #6b7c5c;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+  border: 3px solid white;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.pin-icone span {
+  transform: rotate(45deg);
+  display: block;
+}
+
+/* Emoji inside rotated div — fix rotation */
+.pin-icone {
+  font-style: normal;
+}
+.pin-icone::after {
+  content: attr(data-icon);
+  transform: rotate(45deg);
+  display: block;
+}
+
+.pin:hover .pin-icone {
+  background-color: #4a5c3a;
+  transform: rotate(-45deg) scale(1.15);
+}
+
+/* Card que aparece ao hover */
+.pin-card {
+  position: absolute;
+  bottom: 52px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border-radius: 10px;
+  padding: 14px 16px;
+  min-width: 190px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s, transform 0.2s;
+  transform: translateX(-50%) translateY(6px);
+  z-index: 20;
+}
+
+.pin:hover .pin-card {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+.pin-tipo {
+  display: inline-block;
+  background-color: #6b7c5c;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.pin-info p {
+  font-size: 0.85rem;
+  color: #555;
+  margin-bottom: 5px;
+}
+.pin-nome {
+  font-weight: bold;
+  color: #333 !important;
+  font-size: 0.95rem !important;
+  margin-bottom: 8px !important;
+}
+.pin-preco {
+  color: #4a5c3a !important;
+  font-weight: bold;
+}
+
+/* LEGENDA */
+.legenda {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+  padding: 14px 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 24px;
+  color: #999;
+  font-size: 0.85rem;
+  margin-top: 40px;
+}
